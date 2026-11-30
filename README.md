@@ -4,12 +4,7 @@
 
 <br><br>
 
-## About Me
 
-
-Self-taught professional holding the Google IT Support Certificate. I am passionate about technical support, networking, and systems administration—skills I actively apply in my own homelab (you can check out my network project in the Featured section).
-
-After years of demonstrating responsibility, autonomy, and strong customer service across other professional sectors, I am now seeking my first opportunity as a Junior Help Desk / IT Support Technician to continue learning and helping users solve their technology issues.
 
 ## Learning
 
